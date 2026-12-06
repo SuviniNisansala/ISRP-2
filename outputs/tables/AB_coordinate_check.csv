@@ -1,0 +1,24 @@
+Column,Records compared,Records differing,Examples (ID: main file -> coordinates file),Note
+Unique Property ID,566,0,All IDs unique and identical in both files (join key),Identical
+x coor / y coor,566,0,"No missing values; X 101,067.2-101,564.1 m, Y 192,084.4-193,400.3 m (EPSG:5234 - Kandawala / Sri Lanka Grid)",Identical
+fid,566,0,,Identical
+field_id,566,0,,Identical
+Assessment No,566,104,DEM_00008: '17 1/1' -> '18'; DEM_00009: '17 2/1' -> '19'; DEM_00013: '7 1/1' -> '8'; DEM_00015: '7/1' -> '1-Jul'; DEM_00019: '3 1/1' -> '4',Altered by spreadsheet auto-formatting (dates / fractions) in the coordinates file; original assessment numbers from the main file are kept
+Building Age,566,0,,Identical
+Condition_,566,0,,Identical
+Ground Floor Area,566,0,,Identical
+First Floor Area,566,0,,Identical
+Second Floor Area,566,0,,Identical
+Third Floor Area,566,0,,Identical
+Annual val,566,0,,Identical
+Dis_AB Road,566,0,,Identical
+Dis_Banks,566,0,,Identical
+Dis_Busstops,566,0,,Identical
+Dis_CBD,566,0,,Identical
+Dis_Hospitals,566,0,,Identical
+Dis_Pharmacy,566,0,,Identical
+Dis_Playground,566,0,,Identical
+Dis_Railwaystations,566,0,,Identical
+Dis_Schools,566,0,,Identical
+Dis_Shoppingmalls,566,0,,Identical
+Dis_Supermarket,566,0,,Identical
